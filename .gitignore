@@ -1,0 +1,7 @@
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.tp3_deps/
+resultats_tp3/
